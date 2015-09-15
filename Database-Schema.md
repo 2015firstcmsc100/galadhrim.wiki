@@ -72,7 +72,6 @@
 		_id int(11) AUTO_INCREMENT PRIMARY KEY,
 		code varchar(16) NOT NULL,
 		name varchar(256) NOT NULL,
-		_id varchar(8),
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp,
