@@ -39,8 +39,8 @@
 * Finalize Schedule
 * Swap Section of a Course
 * View Current Schedule
-* Graphical
-* Tabular
+  * Graphical
+  * Tabular
 * View Plan of Study
 * Add Recommended Courses
 * Remove Recommended Courses
