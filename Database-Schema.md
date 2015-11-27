@@ -34,10 +34,10 @@
 		userId int(11),
 		sessionToken varchar(64) NOT NULL,
 		ipAddress varchar(64) NOT NULL,
-		expiration timestamp NOT NULL,
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp,
+		expiration timestamp NOT NULL,
 		UNIQUE(userId, sessionToken)
 	);
 
