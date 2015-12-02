@@ -265,3 +265,14 @@
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp
 	);
+
+	DROP TABLE IF EXISTS plan_of_study;
+	CREATE TABLE plan_of_study(
+		_id int(11) AUTO_INCREMENT PRIMARY KEY,
+		courseId int(11) NOT NULL,
+		curriculumId varchar(10) NOT NULL,
+		studentId varchar(10) NOT NULL,
+		_created timestamp DEFAULT CURRENT_TIMESTAMP,
+		_recStatus varchar(8) DEFAULT 'ACTIVE',
+		_updated timestamp
+	);
