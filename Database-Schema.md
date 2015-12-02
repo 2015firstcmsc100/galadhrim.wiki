@@ -273,6 +273,7 @@
 		curriculumId varchar(10) NOT NULL,
 		studentId varchar(10) NOT NULL,
 		isApproved varchar(10) DEFAULT 'PENDING',
+		previousCourseId int(11),
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp
