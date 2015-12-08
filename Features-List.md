@@ -1,24 +1,24 @@
 #Guest
-* View Announcements
-* View Course Offerings
-* Search a Course Offering
+* ~~View Announcements~~
+* ~~View Course Offerings~~
+* ~~Search a Course Offering~~
 
 #Student
-* Log in
-* Log out
-* View Course Offerings
-* Search a Course Offering
-* View Announcements
-* Enlist a Course
-* Waitlist a Course
-* Cancel a Course
-* Finalize Schedule
+* ~~Log in~~
+* ~~Log out~~
+* ~~View Course Offerings~~
+* ~~Search a Course Offering~~
+* ~~View Announcements~~
+* ~~Enlist a Course~~
+* ~~Waitlist a Course~~
+* ~~Cancel a Course~~
+* ~~Finalize Schedule~~
 * Swap Section of a Course
 * View Current Schedule
   * Graphical
   * Tabular
-* Change Password
-* Reset Password
+* ~~Change Password~~
+* ~~Reset Password~~
 * Add Profile Picture
 * Update Profile Picture
 * View Grades
