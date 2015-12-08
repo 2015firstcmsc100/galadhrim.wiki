@@ -266,6 +266,7 @@
 		_updated timestamp
 	);
 
+
 	DROP TABLE IF EXISTS plan_of_study;
 	CREATE TABLE plan_of_study(
 		_id int(11) AUTO_INCREMENT PRIMARY KEY,
@@ -274,6 +275,20 @@
 		studentId varchar(10) NOT NULL,
 		isApproved varchar(10) DEFAULT 'PENDING',
 		previousCourseId int(11),
+		_created timestamp DEFAULT CURRENT_TIMESTAMP,
+		_recStatus varchar(8) DEFAULT 'ACTIVE',
+		_updated timestamp
+	);
+
+	DROP TABLE IF EXISTS tcg;
+	CREATE TABLE tcg(
+		_id int(11) AUTO_INCREMENT PRIMARY KEY,
+		studentId varchar(10) NOT NULL,
+		startYear varchar(8) NOT NULL,
+		startSemester varchar(16) NOT NULL,
+		endYear varchar(8) NOT NULL,
+		endSemester varchar(16) NOT NULL,
+		isApproved varchar(10) DEFAULT 'PENDING',
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp
