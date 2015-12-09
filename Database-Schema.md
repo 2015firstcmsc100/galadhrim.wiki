@@ -151,7 +151,7 @@
 
 	DROP TABLE IF EXISTS student_adviser;
 	CREATE TABLE student_adviser(
-		_id int(11) NOT NULL AUTO_INCREMENT,
+		_id int(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
 		studentId varchar(10) NOT NULL,
 		registrationAdviser varchar(256) NOT NULL,
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
