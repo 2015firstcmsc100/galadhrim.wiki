@@ -151,8 +151,18 @@
 
 	DROP TABLE IF EXISTS student_adviser;
 	CREATE TABLE student_adviser(
-		_id varchar(10) NOT NULL,
+		_id int(11) NOT NULL AUTO_INCREMENT,
+		studentId varchar(10) NOT NULL,
 		registrationAdviser varchar(256) NOT NULL,
+		_created timestamp DEFAULT CURRENT_TIMESTAMP,
+		_recStatus varchar(8) DEFAULT 'ACTIVE',
+		_updated timestamp,
+	);
+
+	DROP TABLE IF EXISTS room;
+	CREATE TABLE room(
+		_id int(11) NOT NULL AUTO_INCREMENT,
+		room varchar(256) NOT NULL,
 		_created timestamp DEFAULT CURRENT_TIMESTAMP,
 		_recStatus varchar(8) DEFAULT 'ACTIVE',
 		_updated timestamp,
